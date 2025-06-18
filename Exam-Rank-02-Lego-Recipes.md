@@ -9,8 +9,8 @@
 
 * 🔌 Connector Peg: Pointers/array traversal
 
-L0: Foundational Bricks
-ft_print_numbers.c
+## L0: Foundational Bricks
+### ft_print_numbers.c
 ```c
 void ft_print_numbers(void) {  
   char c = '0';          // 🟨 Starter brick  
@@ -22,7 +22,7 @@ void ft_print_numbers(void) {
 ``` 
 **Norm Tip:** Replace printf with write 110.
 
-fizzbuzz.c
+### ### fizzbuzz.c
 ```c
 void fizzbuzz(void) {  
   int i = 1;                              // 🟨 Starter brick  
@@ -41,8 +41,8 @@ void fizzbuzz(void) {
   }  
 }  
 ```
-L1: String Operations
-ft_strlen.c
+## L1: String Operations
+### ft_strlen.c
 ```c
 int ft_strlen(char *str) {  
   int len = 0;                 // 🟨 Baseplate  
@@ -52,7 +52,7 @@ int ft_strlen(char *str) {
   return len;  
 }  
 ```
-rot_13.c
+### rot_13.c
 ```c
 void rotone(char *str) {  
   int i = 0;  
@@ -67,8 +67,8 @@ void rotone(char *str) {
 ```
 Debug Hook: Visualize cipher as LEGO gear rotation 15.
 
-L2: Advanced Logic
-ft_atoi_base.c
+## L2: Advanced Logic
+### ft_atoi_base.c
 ```c
 int ft_atoi_base(char *str, char *base) {  
   int i = 0, sign = 1, res = 0;  
@@ -91,7 +91,7 @@ int ft_atoi_base(char *str, char *base) {
   return res * sign;  
 } 
 ```
-is_power_of_2.c
+### is_power_of_2.c
 ```c
 int is_power_of_2(int n) {  
   if (n <= 0) return 0;       // 🛡️ Safety gate  
@@ -99,8 +99,8 @@ int is_power_of_2(int n) {
   return n == 1;               // 🔌 Logic peg  
 } 
 ```
-L3: Memory & Algorithms
-ft_range.c
+## L3: Memory & Algorithms
+### ft_range.c
 ```c
 int *ft_range(int start, int end) {  
   int len = (end > start) ? end - start : start - end;  
@@ -113,8 +113,8 @@ int *ft_range(int start, int end) {
   }  
   return arr;  
 }
-
-pgcd.c (Euclidean Algorithm)
+```
+### pgcd.c (Euclidean Algorithm)
 ```c
 int pgcd(int a, int b) {  
   while (b != 0) {          // 🔄 Loop until remainder 0  
@@ -125,8 +125,8 @@ int pgcd(int a, int b) {
   return a;  
 }
 ```
-L4: Data Structures
-ft_split.c
+## L4: Data Structures
+### ft_split.c
 ```c
 char **ft_split(char *str, char delim) {  
   int words = 0, i = 0;  
@@ -152,7 +152,7 @@ char **ft_split(char *str, char delim) {
   return res;  
 }
 ```  
-sort_list.c (Bubble Sort)
+### sort_list.c (Bubble Sort)
 ```c
 void sort_list(t_list **head, int (*cmp)(int, int)) {  
   int swapped;  
@@ -172,8 +172,8 @@ void sort_list(t_list **head, int (*cmp)(int, int)) {
   } while (swapped);  
 }
 ``` 
-L5: Complex Systems
-flood_fill.c (DFS)
+## L5: Complex Systems
+### flood_fill.c (DFS)
 ```c
 void flood_fill(char **tab, t_point size, t_point start) {  
   char target = tab[start.y][start.x];  
@@ -196,7 +196,7 @@ void flood_fill(char **tab, t_point size, t_point start) {
   free(stack);  
 }
 ```  
-brainfuck.c
+### brainfuck.c
 ```c
 void brainfuck(char *code) {  
   char tape[4096] = {0};  // 🧱 Memory tape  
