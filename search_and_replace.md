@@ -1,6 +1,4 @@
-  This document breaks down a C program that performs a simple, single-character search and replace operation on a string provided via command-line arguments.
-
-  Code Walkthrough: C Search and Replace Program
+  ## Code Walkthrough: C Search and Replace Program
 
   This document breaks down a C program that performs a simple, single-character search and replace operation on a string provided via command-line arguments.
 
@@ -13,7 +11,7 @@
 
   It processes the source string character by character, performs the replacement where necessary, and prints the resulting string to the console.
 
-  The Code
+ ###  The Code
 ```c
     #include <unistd.h>
 
@@ -36,7 +34,7 @@
 ```
   ---
 
-  Code Breakdown
+ ###  Code Breakdown
 
   main Function and Setup
 
@@ -54,7 +52,7 @@
        * av (argument vector): An array of strings, where av[0] is the program name, av[1] is the first argument, and so on.
    * int i = 0;: A counter i is initialized to 0. It will serve as the index to iterate through the characters of the source string (av[1]).
 
-  Argument Validation
+ ###  Argument Validation
 
 
 
@@ -70,7 +68,7 @@
   If the user provides a different number of arguments, the entire if block is skipped, and the program simply prints a newline and exits.
 
 
-  The Main Loop
+ ###  The Main Loop
 ```c
    1         while (av[1][i] != 0 && av[2][1] == '\0' && av[3][1] == '\0')
    2         {
@@ -92,7 +90,7 @@
 ```
 3. The same check is performed on the third argument to ensure it is also a single character.
 
-  Search and Replace Logic
+  ### Search and Replace Logic
 
 
 ```c
@@ -103,7 +101,7 @@
    * It compares the current character of the source string (av[1][i]) to the character to be found (av[2][0]).
    * If they match, it overwrites the character in av[1] with the replacement character (av[3][0]).
 
-  Printing and Iteration
+ ###  Printing and Iteration
 
 
 ```c
@@ -115,7 +113,7 @@
      the character whether it was the original or the replacement.
    * i++: The index i is incremented to move to the next character for the next loop iteration.
 
-  Final Output
+###   Final Output
 ```c
    1     }
    2     write (1, "\n", 1);
@@ -152,7 +150,7 @@ return (0);
    4. The loop finishes when it reaches the end of the string.
    5. A final newline character is printed.
 
-  Final Output: 
+ ###  Final Output: 
 ```
     hexxo worxd
 ```
