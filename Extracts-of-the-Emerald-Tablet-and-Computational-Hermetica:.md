@@ -283,8 +283,10 @@ Building memorable narratives is a powerful learning technique that helps anchor
      leftovers. This mirrors how the code is structured.
 
 
+***
 
-###-> Could our friend the Alchemist help us with print_bits?
+
+### -> Could our friend the Alchemist help us with print_bits?
 
 **✦ Absolutely.** The Alchemist is perfect for this task. Revealing the hidden binary soul of a number is a deep and fundamental kind of magic, far more intricate than
   simply changing its form.
@@ -296,8 +298,8 @@ Building memorable narratives is a powerful learning technique that helps anchor
 
   ---
 
-###The Revision Story: "The Alchemist and the Binary Soul"
-####The Characters & Setting:
+### The Revision Story: "The Alchemist and the Binary Soul"
+#### The Characters & Setting:
 
 
    * The Alchemist's Sanctum: A chamber lined with lenses, crystals, and focusing mirrors.
@@ -312,7 +314,7 @@ Building memorable narratives is a powerful learning technique that helps anchor
      the outcome.
    * The Scribe's Quill (`write`): Used to record the results of the test.
 
-###The Story:
+### The Story:
 
 
   A scholar brings the Alchemist a Captured Essence of the number 2 and asks him to reveal its "Binary Soul"—the pattern of Light and Void that forms its existence.
@@ -408,9 +410,9 @@ void    print_bits(unsigned char octet)
 
   ---
 
-  ### The Revision Story: "The Alchemist and the Shifting Essence"
+#### The Revision Story: "The Alchemist and the Shifting Essence"
 
-  ####The Characters & Setting:
+#### The Characters & Setting:
 
 
    * The Alchemist's Sanctum: The same chamber.
@@ -422,12 +424,12 @@ void    print_bits(unsigned char octet)
    * The Resonance Test (`&`): The same test as before.
    * The Scribe's Quill (`write` or `ft_putchar`): The same recording tool.
 
- ####The Story:
+#### The Story:
 
   The scholar once again brings the Alchemist a Captured Essence of the number 2. The Alchemist, feeling that a different technique is warranted, decides to use the
   "Spell of the Shifting Essence."
 
-  Chapter 1: The Ritual Begins (The Loop)
+#### Chapter 1: The Ritual Begins (The Loop)
 
 
   The Alchemist's goal is the same: to scan all 8 particles from the Most Significant (position 7) down to the Least Significant (position 0).
@@ -435,7 +437,7 @@ void    print_bits(unsigned char octet)
 
   He announces, "The ritual begins at the seventh position and will proceed down to the zeroth." (int i = 7; while (i >= 0))
 
-  Chapter 2: Aligning the Essence (The Bit Shift)
+#### Chapter 2: Aligning the Essence (The Bit Shift)
 
   Instead of moving his tool, the Alchemist now moves the Essence itself.
 
@@ -451,8 +453,7 @@ void    print_bits(unsigned char octet)
 
    3. Scribing the Result: The Alchemist takes his Quill and scribes the symbol for Void: '0'.
 
-
-  ### Chapter 3: Continuing the Scan
+#### Chapter 3: Continuing the Scan
 
   The Alchemist methodically continues his work. For each step, he uses the original, unaltered Essence and shifts it by the required amount.
 
@@ -469,7 +470,7 @@ void    print_bits(unsigned char octet)
      He scribes a final '0'.
 
 
- ###  Chapter 4: The Soul Revealed
+#### Chapter 4: The Soul Revealed
 
   The ritual is complete. The final scroll reads:
 
@@ -479,7 +480,7 @@ void    print_bits(unsigned char octet)
 
   ---
 
- ###  The Alchemical Difference: A Summary
+###  The Alchemical Difference: A Summary
 
 
   | Feature | Spell of the Focused Probe | Spell of the Shifting Essence |
