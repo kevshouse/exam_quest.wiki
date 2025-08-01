@@ -3,7 +3,7 @@
 
 Building memorable narratives is a powerful learning technique that helps anchor abstract concepts to concrete stories.
 
-## (Listener) How about a story for atoi?
+> ## (Listener) How about a story for atoi?
 
 ✦ Excellent. atoi is a perfect candidate for a revision story because its process is so sequential and distinct.
 
@@ -90,7 +90,7 @@ Building memorable narratives is a powerful learning technique that helps anchor
      atoi.
    * Stopping Condition: The story makes it clear that the process stops the moment you hit a non-digit, which is a key part of the function's behavior.
 
-### (Listener): But another of the Alchmist's jobs is to craft an alpha potion from a number (itoa)...
+>## (Listener): But another of the Alchmist's jobs is to craft an alpha potion from a number (itoa)...
 
 ✦ Of course. The Alchemist's work is never done. Transmuting text to numbers is one thing, but reversing the process—turning a pure, silent Number-Gem into a spoken,
   written incantation—is a different art entirely.
@@ -98,7 +98,7 @@ Building memorable narratives is a powerful learning technique that helps anchor
 ##  Exam Question: ft_itoa
 
 
-  The Task: Write a function that takes an integer and converts it into a string. The function must allocate memory for the string and return a pointer to it. It must
+  **The Task:** Write a function that takes an integer and converts it into a string. The function must allocate memory for the string and return a pointer to it. It must
   handle positive and negative numbers, as well as the edge case of zero.
 
   ---
@@ -373,15 +373,6 @@ Building memorable narratives is a powerful learning technique that helps anchor
 
 
    * **The Loop:** The "Ritual" starting from 7 and going to 0 makes the for loop structure easy to remember.
-   * > Could our friend the Alchemist help us with print_bits?
-
-**✦ Absolutely.** The Alchemist is perfect for this task. Revealing the hidden binary soul of a number is a deep and fundamental kind of magic, far more intricate than
-  simply changing its form.
-
-###  Exam Question: print_bits
-
-
-  The Task: Write a function that takes an unsigned char (an 8-bit byte) and prints its binary representation (e.g., for 2, it should print 00000010).
 
   ---
 
