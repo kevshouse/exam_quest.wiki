@@ -134,7 +134,7 @@ Building memorable narratives is a powerful learning technique that helps anchor
       Finality (\0). In total, he needs a scroll of 3 + 1 + 1 = 5 character spaces.
    3. Summon the Scroll (`malloc`): He raises his hands and chants the "Spell of Creation," summoning a blank scroll of precisely 5 spaces. If the magic fails and the
       scroll doesn't appear (malloc returns NULL), the entire process is abandoned.
-
+([See also this version of the "scrying of magnitude"](https://github.com/kevshouse/exam_quest/wiki/Extracts-of-the-Emerald-Tablet-and-Computational-Hermetica:))
 ####  Chapter 2: The Careful Shattering (Generating Digits in Reverse)
 
   Now, with the blank scroll waiting, the Scribe must carefully break down the gem. He knows this process shatters it from right to left.
